@@ -1,28 +1,36 @@
-# Hi, I'm Mehmet 👋
+# Hi, I'm Mehmet Küçük 👋
 
-Junior software engineer from Izmir, Türkiye (open to remote). I build with AI coding agents (Codex and Claude Code, often in parallel) and verify their output with automated tests and CI.
+Software Engineer based in Türkiye, focused on Android, full-stack web development, and applied machine learning.
 
-**Main stack:** Kotlin / Android · TypeScript / React / Next.js · Python (ML/NLP) · SQL
+I build maintainable, production-oriented applications with Kotlin, TypeScript, Next.js, Python, and SQL. I care about clear architecture, automated testing, CI, and documentation.
 
-## Featured work
+- 🌐 Portfolio: [mehmet-kucuk-dev.vercel.app](https://mehmet-kucuk-dev.vercel.app/)
+- 💼 Open to software engineering opportunities and collaborations
+- 📫 Email: [mehmetkucuk3599@gmail.com](mailto:mehmetkucuk3599@gmail.com)
+- 🔗 LinkedIn: [linkedin.com/in/mehmetkucuk99](https://www.linkedin.com/in/mehmetkucuk99/)
 
-**[GymTracker](https://github.com/MehmetKucukOfficial/GymTracker)**: offline-first Android fitness app (Kotlin, Room)
-- 23 merged pull requests, 99 commits, merges gated by GitHub Actions CI
-- Built with Codex and Claude Code under a written [AGENTS.md](https://github.com/MehmetKucukOfficial/GymTracker/blob/master/AGENTS.md) agreement: tests, explicit migrations and a handoff note for every change
-- Unit, instrumented and screenshot (golden) tests; signed-release and performance gates; English and Turkish localization
+## Featured projects
 
-**[Portfolio](https://portfolio-orpin-kappa-33.vercel.app/)**: Next.js 16, TypeScript, Tailwind CSS ([source](https://github.com/MehmetKucukOfficial/portfolio))
+| Project | Stack | Highlights |
+| --- | --- | --- |
+| [GymTracker](https://github.com/MehmetKucukOfficial/GymTracker) | Kotlin, Android, Room | Offline-first fitness tracking, workout and nutrition management, localization, automated tests and CI |
+| [Portfolio](https://github.com/MehmetKucukOfficial/portfolio) | Next.js, TypeScript, Tailwind CSS | Responsive personal portfolio with project showcase and contact form |
+| [NewsApp](https://github.com/MehmetKucukOfficial/NewsApp) | Kotlin, MVVM, Retrofit, Room | News discovery, search, favorites and NLP-assisted summaries |
+| [VoiceProject](https://github.com/MehmetKucukOfficial/VoiceProject) | Python, scikit-learn, MFCC, SVM | Turkish speech recognition and speaker identification desktop application |
+| [Hospital Management](https://github.com/MehmetKucukOfficial/Hospital-Management) | Node.js, Express, MySQL, Socket.io | Appointment, staff, pharmacy and real-time messaging workflows |
+| [Fiverr Clone](https://github.com/MehmetKucukOfficial/Fiverr) | Next.js, PostgreSQL, Prisma, Stripe | Full-stack marketplace with gigs, orders, reviews, messaging and payments |
 
-**[NewsApp](https://github.com/MehmetKucukOfficial/NewsApp)**: Android news app with NLP-based summaries (Kotlin, MVVM, Retrofit, Room)
+## Core technologies
 
-**[Speaker Recognition](https://github.com/MehmetKucukOfficial/VoiceProject)**: Turkish speaker recognition with MFCC features and SVM (Python, scikit-learn)
-
-**[Fiverr Clone](https://github.com/MehmetKucukOfficial/Fiverr)**: full-stack marketplace (Next.js, PostgreSQL, Prisma, Stripe)
+- **Android:** Kotlin, MVVM, Room, Retrofit, Coroutines
+- **Frontend:** TypeScript, React, Next.js, Tailwind CSS
+- **Backend:** Node.js, Express, Python, FastAPI, REST APIs
+- **Data & ML:** SQL, PostgreSQL, MySQL, MongoDB, scikit-learn, NLP
+- **Engineering:** Git, GitHub Actions, automated testing, Docker
 
 ## How I work
 
-- Small, reviewable pull requests with clear descriptions
-- AI for speed, tests and CI for trust
-- Written, async communication: plans, handoff notes and docs live in the repo
-
-📫 mehmetkucuk3599@gmail.com
+- Break work into small, reviewable changes
+- Use tests and CI to verify behavior
+- Document architecture, setup steps, and technical decisions
+- Use AI-assisted development tools responsibly while keeping engineering decisions and validation human-led
